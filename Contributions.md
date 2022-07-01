@@ -1,11 +1,5 @@
 # Contributing Code to Rusty MUD
 
-- Rusty MUD is a MUD Server / Engine written in Rust
-- Part of LagDaemon Programming Tutorial Series on Rust
-- Found Here: [Rusty LagDaemon](https://www.youtube.com/playlist?list=PLuzHVjFScUXW4bacZvaahwVlOK9DkcNRG)
-
-# Contributions
-
 To contribute to this project follow this procedure:
 
 1. Fork the [wwestlake/rusty-mud](https://github.com/wwestlake/rusty-mud) repository.
