@@ -1,1 +1,1 @@
-Rusty MUD &copy; 2022, All Rights Reserved (Released under the MIT License)
+Rusty MUD &copy; 2022 William W. Westlake, All Rights Reserved (Released under the MIT License)
